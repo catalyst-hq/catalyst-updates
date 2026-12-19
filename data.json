@@ -267,12 +267,12 @@
     "buttons": [
       {
         "text": "Send Feedback",
-        "url": "mailto:hello@get-catalyst.dev?subject=Catalyst Studio Feedback",
+        "url": "mailto:hello@catalyst-studio.dev?subject=Catalyst Studio Feedback",
         "primary": true
       },
       {
         "text": "Report Issue",
-        "url": "mailto:hello@get-catalyst.dev?subject=Catalyst Studio Issue",
+        "url": "mailto:hello@catalyst-studio.dev?subject=Catalyst Studio Issue",
         "primary": false
       }
     ]
